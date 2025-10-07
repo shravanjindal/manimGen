@@ -1,0 +1,51 @@
+# Core LangGraph and LangChain dependencies
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-openai>=0.2.0
+langchain-community>=0.3.0
+
+# Search tools
+langchain-tavily>=0.2.0
+duckduckgo-search>=6.0.0
+
+# Data validation and serialization
+pydantic>=2.0.0
+
+# OpenAI API
+openai>=1.0.0
+
+# Web search (alternative)
+tavily-python>=0.4.0
+
+# Async support
+aiohttp>=3.9.0
+
+# Utilities
+typing-extensions>=4.8.0
+python-dotenv>=1.0.0
+
+# JSON handling (for structured outputs)
+jsonschema>=4.19.0
+
+# Optional: Enhanced search capabilities
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# Video processing (future use)
+# ffmpeg-python>=0.2.0  # Uncomment when implementing video combination
+
+# Monitoring and logging
+rich>=13.0.0  # For better console output
+
+# Development and testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+black>=23.0.0
+flake8>=6.0.0
+
+# Video composition (optional but recommended)
+moviepy>=1.0.3
+
+# For better error handling and logging
+urllib3>=2.0.0 

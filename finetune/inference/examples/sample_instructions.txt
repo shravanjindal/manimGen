@@ -1,0 +1,10 @@
+Create a red circle that moves from left to right across the screen
+Show text 'Hello Manim' that writes itself, then fades out after 2 seconds
+A blue square that rotates 360 degrees while scaling up and down
+Two circles that collide in the center and create a flash effect
+A sine wave that draws itself from left to right with a moving dot tracing the path
+Mathematical equation that appears term by term: x^2 + 2x + 1 = (x+1)^2
+A pendulum swinging back and forth with its trajectory traced in green
+Three colorful balls bouncing around the screen with particle trails
+Text that transforms from 'MATH' to mathematical symbols like π, ∑, ∫
+A graph that animates plotting points and drawing connecting lines in real-time 
